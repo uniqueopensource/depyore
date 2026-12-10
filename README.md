@@ -52,3 +52,7 @@ steps:
 ```
 
 The action scans the checkout without running project code. Run the restore and investigate commands on trusted projects in your own environment.
+
+## Related tools
+
+For a current Node project that needs a quick setup check, try [Project Ready](https://github.com/Unique50101/project-ready). For an old `.ipynb` that needs diagnosis before you rebuild its environment, start with [Notebook Doctor](https://github.com/Unique50101/notebookdoctor).
