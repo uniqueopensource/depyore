@@ -12,7 +12,7 @@ dependencies = ["packaging>=24"]
 [project.scripts]
 depyore = "depyore.cli:main"
 [project.urls]
-Repository = "https://github.com/Unique50101/depyore"
+Repository = "https://github.com/uniqueopensource/depyore"
 Homepage = "https://uniqueoss.com"
 [tool.setuptools]
 packages = ["depyore"]

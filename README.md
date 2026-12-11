@@ -46,7 +46,7 @@ steps:
   - uses: actions/checkout@v4
     with:
       fetch-depth: 0
-  - uses: Unique50101/depyore@v0.1.0
+  - uses: uniqueopensource/depyore@v0.1.0
     with:
       path: .
 ```
@@ -55,4 +55,4 @@ The action scans the checkout without running project code. Run the restore and 
 
 ## Related tools
 
-For a current Node project that needs a quick setup check, try [Project Ready](https://github.com/Unique50101/project-ready). For an old `.ipynb` that needs diagnosis before you rebuild its environment, start with [Notebook Doctor](https://github.com/Unique50101/notebookdoctor).
+For a current Node project that needs a quick setup check, try [Project Ready](https://github.com/uniqueopensource/project-ready). For an old `.ipynb` that needs diagnosis before you rebuild its environment, start with [Notebook Doctor](https://github.com/uniqueopensource/notebookdoctor).
