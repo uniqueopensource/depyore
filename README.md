@@ -1,6 +1,6 @@
 # Depyore
 
-[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/depyore/pkgs/container/depyore)
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/depyore?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/depyore)
 
 Bring old code back to life. Depyore reads a checkout, finds clues about its original runtime, and asks uv or npm to rebuild its dependencies. It writes a separate environment and a JSON report. Free under MIT. No AI key.
 
@@ -42,7 +42,7 @@ Python recovery requests the declared interpreter from uv, or uses the current i
 The image brings Python, uv, Node.js and npm. From the project you want to recover:
 
 ```sh
-docker run --rm -v "${PWD}:/project" ghcr.io/uniqueopensource/depyore:0.1.0 scan .
+docker run --rm -v "${PWD}:/project" uniqueoss/depyore:0.1.0 scan .
 ```
 
 The command is the same in Bash, zsh and PowerShell.
