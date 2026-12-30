@@ -1,5 +1,7 @@
 # Depyore
 
+[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/depyore/pkgs/container/depyore)
+
 Bring old code back to life. Depyore reads a checkout, finds clues about its original runtime, and asks uv or npm to rebuild its dependencies. It writes a separate environment and a JSON report. Free under MIT. No AI key.
 
 ## Try a recovery
@@ -34,6 +36,16 @@ depyore investigate examples/python --date 2021-12-31 --verify check.py --try-pi
 The report compares the versions visible to the scanning Python interpreter or installed in the source project's node_modules with recovered versions. Missing import candidates require review before adding them to a manifest. Python module names can differ from package names. Python projects need PEP 508 dependencies in requirements.txt or project.dependencies. Editable installs, requirements-file options, source-only Python releases, npm workspaces and native install scripts are outside this release. A failed check exits nonzero and retains its run directory for inspection. Repeated runs leave earlier results available.
 
 Python recovery requests the declared interpreter from uv, or uses the current interpreter if no hint exists. Node recovery reads numeric major, minor or patch hints from .nvmrc or engines.node. If the installed runtime differs, it requests a dated Node binary from npm and runs the verification script with it. Complex engine ranges use the installed Node and npm engine validation. A Git date is a clue, and later maintenance commits can make an explicit date more accurate.
+
+## Run with Docker
+
+The image brings Python, uv, Node.js and npm. From the project you want to recover:
+
+```sh
+docker run --rm -v "${PWD}:/project" ghcr.io/uniqueopensource/depyore:0.1.0 scan .
+```
+
+The command is the same in Bash, zsh and PowerShell.
 
 ## Node CLI
 
