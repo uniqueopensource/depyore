@@ -68,3 +68,11 @@ The action scans the checkout without running project code. Run the restore and 
 ## Related tools
 
 For a current Node project that needs a quick setup check, try [Project Ready](https://github.com/uniqueopensource/project-ready). For an old `.ipynb` that needs diagnosis before you rebuild its environment, start with [Notebook Doctor](https://github.com/uniqueopensource/notebookdoctor).
+
+<!-- CONTRIBUTORS:START -->
+<h2>Contributors <a href="https://github.com/uniqueopensource/depyore/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/depyore/main/.github/contributors/count.svg" alt="2" height="20" align="top"/></a></h2>
+<p>
+  <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/depyore/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/durgeshmatam" title="durgeshmatam"><img src="https://raw.githubusercontent.com/uniqueopensource/depyore/main/.github/contributors/durgeshmatam.svg" width="40" height="40" alt="durgeshmatam"/></a>
+</p>
+<!-- CONTRIBUTORS:END -->
