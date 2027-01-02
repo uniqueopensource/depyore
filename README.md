@@ -1,8 +1,48 @@
-# Depyore
+<div align="center">
 
+<h1>Depyore</h1>
+
+**Bring old code back to life.**
+
+Restore the Python and Node.js dependencies a project had on the day it worked.
+
+[Website](https://uniqueoss.com) · [Releases](https://github.com/uniqueopensource/depyore/releases) · [Issues](https://github.com/uniqueopensource/depyore/issues)
+
+[![Tests](https://github.com/uniqueopensource/depyore/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/depyore/actions/workflows/test.yml)
+[![PyPI version](https://img.shields.io/pypi/v/depyore?logo=pypi&logoColor=white&label=PyPI&color=3775A9)](https://pypi.org/project/depyore/)
 [![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/depyore?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/depyore)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/depyore?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/depyore/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
-Bring old code back to life. Depyore reads a checkout, finds clues about its original runtime, and asks uv or npm to rebuild its dependencies. It writes a separate environment and a JSON report. Free under MIT. No AI key.
+</div>
+
+**Windows (PowerShell)**
+
+```powershell
+irm https://raw.githubusercontent.com/uniqueopensource/depyore/main/install.ps1 | iex
+```
+
+**Windows (Command Prompt)**
+
+```bat
+powershell -ExecutionPolicy ByPass -c "irm https://raw.githubusercontent.com/uniqueopensource/depyore/main/install.ps1 | iex"
+```
+
+**macOS and Linux (Terminal)**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/uniqueopensource/depyore/main/install.sh | sh
+```
+
+Works on a computer without Node.js or Python. Everything it needs comes along. Run it again any time to update.
+
+Then run it. If the command is not found, open a new terminal window first.
+
+```sh
+depyore scan .
+```
+
+Depyore reads a checkout, finds clues about its original runtime, and asks uv or npm to rebuild its dependencies. It writes a separate environment and a JSON report. Free under MIT. No AI key.
 
 ## Try a recovery
 
