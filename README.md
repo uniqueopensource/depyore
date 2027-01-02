@@ -11,7 +11,6 @@ Restore the Python and Node.js dependencies a project had on the day it worked.
 [![Tests](https://github.com/uniqueopensource/depyore/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/depyore/actions/workflows/test.yml)
 [![PyPI version](https://img.shields.io/pypi/v/depyore?logo=pypi&logoColor=white&label=PyPI&color=3775A9)](https://pypi.org/project/depyore/)
 [![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/depyore?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/depyore)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/depyore?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/depyore/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
 </div>
